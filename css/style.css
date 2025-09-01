@@ -1,0 +1,73 @@
+/* EstilosGenerales */
+
+*{font-family: "Rubik", sans-serif;}
+
+ul{
+    list-style-type: none;
+}
+
+.texto-mayuscula{
+    text-transform: uppercase;
+}
+
+.ul-navbar{
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+.ul-navbar li a {
+    color:rgb(248, 246, 246);
+    font-weight: 500;
+    text-decoration: none;
+
+}
+/* Header */
+
+.index-header{
+    background-image: url(../img/fondoPrincipal.avif);
+    height: 100vh;
+    position: relative;
+}
+
+.header-contenedor-superior{
+    padding: 0.01rem;
+    position: fixed;
+    top: 0;
+}
+.header-contenedor-inferior{
+    font-size: 2rem;
+    width: 80%;
+    margin: 0 auto;
+}
+/* Main */
+.card-algoritmo{
+    background-color: rgb(219, 214, 214);
+    max-width: 15rem;
+    border: 1px solid #000000b4;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+}
+.card-algoritmo button{
+    width: 50%;
+    margin: 0 auto;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+
+}
+.algoritmo-contenedor-flex{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+/* Footer */
+.fondo{
+    background-color:  rgb(184, 180, 180);
+    max-width: 15rem;
+}
+
+
+@media only screen and (min-width: 900px)
+{}
